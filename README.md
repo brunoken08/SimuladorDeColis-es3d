@@ -140,4 +140,4 @@ simulador_colisoes_3d_rotacao.py
 
 ## Observações
 
-Todas as dimensões, posições, velocidades e massas devem usar unidades coerentes entre si. As unidades físicas podem ser ajustadas pelo usuário, desde que sejam mantidas a mesma escala em toda a simulação.
+Todas as dimensões, posições, velocidades e massas devem usar unidades coerentes entre si. As unidades físicas podem ser ajustadas pelo usuário, desde que sejam mantidas a mesma escala em toda a simulação. Para rodar no terminal, use a versão 3.13 do python.
